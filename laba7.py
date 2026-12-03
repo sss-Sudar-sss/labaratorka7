@@ -78,7 +78,7 @@ def input_non_negative_float(prompt):
         value = input_float(prompt)
         if value >= 0:
             return value
-        print("  Ошибка: число должно быть неотрицательным.")
+        print("Ошибка: число должно быть неотрицательным.")
 
 
 def input_positive_int(prompt):
