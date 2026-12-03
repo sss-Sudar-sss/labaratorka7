@@ -47,4 +47,16 @@ def SumRange(A, B):
         total += i
         return total
 
-def task2()
+def task2():
+    print("Задание 2")
+    A = input_int("Введите A: ")
+    B = input_int("Введите B: ")
+    C = input_int("Введите C: ")
+    s_AB=SumRange(A, B)
+    s_BC = SumRange(B, C)
+    print(f"Сумма от A до B: {s_AB}")
+    print(f"Сумма от B до C: {s_BC}")
+
+#3
+def input_float(value):
+    while True:
