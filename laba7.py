@@ -50,7 +50,7 @@ def SumRange(A, B):
     total = 0
     for i in range(A, B + 1):
         total += i
-        return total
+    return total
 
 
 def task2():
@@ -91,7 +91,7 @@ def input_positive_int(prompt):
 
 def sqrt_rec(a, n):
     if n <= 0:
-        return 1 + a / 2
+        return (1 + a) / 2
     x_prev = sqrt_rec(a, n - 1)
     return 0.5 * (x_prev + a / x_prev)
 
