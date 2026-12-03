@@ -95,3 +95,28 @@ def task3():
     root=sqrt_rec(a, n)
     print(f"Приближённое значение sqrt({a}) = {root}")
     print(f"Точное значение math.sqrt({a}) = {math.sqrt(a)}")
+
+
+
+def main():
+    print("Добрый день! Лабораторная работа 7 (вариант 11)")
+    while True:
+        print("Меню:")
+        print("1. Запустить задание 1")
+        print("2. Запустить задание 2")
+        print("3. Запустить задание 3")
+        print("0. Выход")
+        choice=input("Выберите пункт меню (только цифра): ")
+        if choice=="1":
+            task1()
+        elif choice=="2":
+            task2()
+        elif choice=="3":
+            task3()
+        elif choice=="0":
+            print("Работа завершена.")
+            print("Хорошего дня!")
+            break
+        else:
+            print("Неверный ввод. Попробуйте снова.")
+main()
